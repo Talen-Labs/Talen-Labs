@@ -5,6 +5,16 @@ Building practical **AI tools, coding-agent skills, and business automation syst
 
 ---
 
+#### TalenLabs · 创作者网页工具
+
+[打开 TalenLabs 创作者工具](https://api.talenlabs.com/api-hub/creator-tools)，在浏览器里处理作品链接，或按行业查找选题。
+
+- [视频转文字](https://api.talenlabs.com/api-hub/video-to-text) · 提取抖音、小红书视频的口播文案，或读取 B 站已有的公开字幕。
+- [评论导出到 Excel](https://api.talenlabs.com/api-hub/comment-export) · 把公开一级评论整理成表格，每条评论一行。
+- [抖音低粉爆款](https://api.talenlabs.com/api-hub/douyin-hits) · 选行业和时间范围，对照作者粉丝数、作品播放量和点赞数。
+
+---
+
 #### Featured Open-Source Projects · 精选开源项目
 
 - **[WorkPulse](https://github.com/Talen-Labs/WorkPulse)** — Free, open-source work logs and AI daily reports for macOS & Windows / 免费开源的工作日志与 AI 日报工具
