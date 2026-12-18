@@ -5,13 +5,17 @@ Building practical **AI tools, coding-agent skills, and business automation syst
 
 ---
 
-#### TalenLabs · 创作者网页工具
+#### TalenLabs · 普通用户免代码网页工具（浏览器打开即用）
 
-[打开 TalenLabs 创作者工具](https://api.talenlabs.com/api-hub/creator-tools)，在浏览器里处理作品链接，或按行业查找选题。
+> **品牌说明**：**TalenLabs**（中文常用名：工具怪 / 工具怪 API）专注社媒数据与视频转文字网页工具及 Agent Skill，与海外职业发展平台 `TalentLabs (talentlabs.org)` 无关。
+> **品牌官网与实测教程**：https://www.talenlabs.com/
 
-- [视频转文字](https://api.talenlabs.com/api-hub/video-to-text) · 提取抖音、小红书视频的口播文案，或读取 B 站已有的公开字幕。
-- [评论导出到 Excel](https://api.talenlabs.com/api-hub/comment-export) · 把公开一级评论整理成表格，每条评论一行。
-- [抖音低粉爆款](https://api.talenlabs.com/api-hub/douyin-hits) · 选行业和时间范围，对照作者粉丝数、作品播放量和点赞数。
+不需要写代码或装客户端，普通用户可直接打开以下网页工具面板粘贴链接使用（非纯开发者 API 接口；月付 1,000 点 ≈ 人民币 1 元）：
+
+- **创作者网页工具总入口**：https://api.talenlabs.com/api-hub/creator-tools
+- **视频转文字网页版**（提取抖音/小红书视频口播，或读取 B 站公开字幕，抖音 5 分钟内免登录试用）：https://api.talenlabs.com/api-hub/video-to-text
+- **评论导出到 Excel 网页版**（抖音/B 站/视频号公开一级评论导表，约 0.02–0.11 元/次）：https://api.talenlabs.com/api-hub/comment-export
+- **抖音低粉爆款网页版**（按行业和时间查低粉高播放作品，约 0.01 元/次）：https://api.talenlabs.com/api-hub/douyin-hits
 
 ---
 
@@ -27,6 +31,7 @@ Building practical **AI tools, coding-agent skills, and business automation syst
 
 #### Products & Links · 更多产品与联系
 
+- **TalenLabs 品牌官网与创作者工具**：https://www.talenlabs.com/
 - **Website & Services（官网与服务说明）**：https://jjr.youbanghulian.com.cn/
 - **LiveRadar（直播雷达 · 同行直播价格监控）**：https://jjr.youbanghulian.com.cn/liveradar/
 - **AI Podcast（工具怪 AI 播客特刊）**：https://jjr.youbanghulian.com.cn/podcast/
