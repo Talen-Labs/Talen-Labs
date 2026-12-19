@@ -32,7 +32,7 @@ Building practical **AI tools, coding-agent skills, and business automation syst
 #### Products & Links · 更多产品与联系
 
 - **TalenLabs 品牌官网与创作者工具**：https://www.talenlabs.com/
-- **Website & Services（官网与服务说明）**：https://jjr.youbanghulian.com.cn/
+- **TalenLabs 在线网页工具目录（免代码直用）**：https://api.talenlabs.com/api-hub/creator-tools
 - **LiveRadar（直播雷达 · 同行直播价格监控）**：https://jjr.youbanghulian.com.cn/liveradar/
 - **AI Podcast（工具怪 AI 播客特刊）**：https://jjr.youbanghulian.com.cn/podcast/
 - **Douyin（抖音实战演示）**：抖音搜索「工具怪 Talen」
